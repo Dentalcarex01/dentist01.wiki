@@ -2,7 +2,7 @@ Dentists are a necessary part of our society, and many people don’t realise ju
 
 1. Compare prices between dentists. When you have a specific need that needs to be met, look at different dentists and see who offers the best deal. There may be a dentist out there who is offering discounts for patients who book in advance or offer special deals for children or seniors.
 2. Ask your dentist about bulk discounts. Many dentists offer bulk discounts for patients who come in with a large number of teeth needing work done at once. This way, the cost of the procedure is spread out among more patients, reducing the overall cost per patient.
-3. Compare oral surgery rates between hospitals. Hospitals can charge significantly different rates for oral surgery depending on where they are located and what type of hospital they are affiliated with. Use online resources like RateMDs to compare rates and find the best deal for you or your family member.
+3. Compare oral surgery rates between hospitals. Hospitals can charge significantly different rates for oral surgery depending on where they are located and what type of hospital they are affiliated with. Use online resources to compare rates and find the best deal for you or your family member.
 4. Get a dental plan or discount card from your insurance company or government program.
 
 ## **Get a dental plan**

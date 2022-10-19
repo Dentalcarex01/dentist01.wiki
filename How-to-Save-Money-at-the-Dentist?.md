@@ -29,7 +29,7 @@ It's important to schedule regular check-ups with your dentist to monitor your o
 
 ## **Brush and floss every day**
 
-If you want to keep your teeth clean and healthy, brushing and flossing are essential habits. According to the American Dental Association, people who brush and floss regularly have up to 80% less plaque and up to 99% less tooth decay than people who don't. Here are some tips on how to save money at the dentist:
+If you want to keep your teeth clean and healthy, brushing and flossing are essential habits. According to the Dental Association, people who brush and floss regularly have up to 80% less plaque and up to 99% less tooth decay than people who don't. Here are some tips on how to save money at the dentist:
 
 1. Ask your dentist about dental hygiene plans that offer discounts for patients who complete a full set of appointments.
 
